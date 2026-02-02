@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Daily Planner</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            padding: 20px;
+        }
+
+        .planner {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        h3 {
+            margin-top: 20px;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        li {
+            margin: 6px 0;
+        }
+
+        textarea {
+            width: 100%;
+            height: 80px;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 15px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="planner">
+
+    <h1>TO_DO_LIST</h1>
+
+    <label><b>Date:</b></label>
+    <input type="date" id="date">
+
+    <h3>Tasks</h3>
+    <ul id="tasks">
+        <li><input type="checkbox"> Wake up early</li>
+        <li><input type="checkbox"> Study Python</li>
+        <li><input type="checkbox"> Workout</li>
+        <li><input type="checkbox"> Revision</li>
+    </ul>
+
+    <h3>Top Priorities</h3>
+    <ul id="priorities">
+        <li><input type="checkbox"> Assignment</li>
+        <li><input type="checkbox"> Practice coding</li>
+    </ul>
+
+    <h3>For Tomorrow</h3>
+    <ul id="tomorrow">
+        <li><input type="checkbox"> Revise notes</li>
+        <li><input type="checkbox"> Plan schedule</li>
+    </ul>
+
+    <h3>Don't Forget</h3>
+    <ul id="dontforget">
+        <li><input type="checkbox"> Drink water</li>
+        <li><input type="checkbox"> Call home</li>
+    </ul>
+
+    <h3>Notes</h3>
+    <textarea id="notes" placeholder="Write notes here..."></textarea>
+
+    <button onclick="savePlanner()">Save Planner</button>
+
+</div>
+
+<script src="../static/script.js"></script>
+
+</body>
+</html>
